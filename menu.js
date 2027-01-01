@@ -2,7 +2,7 @@
 window.FOOSTO_MENU = {
   "source": "https://menu.foosto.com/",
   "changedAt": "2027-01-01T17:56:17.223Z",
-  "checkedAt": "2027-01-01T17:56:17.223Z",
+  "checkedAt": "2027-01-01T23:15:50.169Z",
   "count": 3,
   "items": [
     {
